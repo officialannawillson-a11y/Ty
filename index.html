@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;background:#000}
+#videoWrap{position:fixed;inset:0}
+video{width:100%;height:100%;object-fit:contain}
+#overlay{position:absolute;inset:0}
+</style>
+</head>
+<body>
+
+<div id="videoWrap">
+  <video id="vid" muted playsinline>
+    <source src="https://files.catbox.moe/qkbcss.mp4" type="video/mp4">
+  </video>
+  <div id="overlay" onclick="handleTouch()"></div>
+</div>
+
+<script>
+const v=document.getElementById("vid");
+let t=false;
+
+v.addEventListener("canplay",()=>{v.play()});
+
+function handleTouch(){
+  if(t) return;
+  t=true;
+
+  let actions=[
+    "https://remorseoblivionnations.com/rtc9t0r6qh?key=161a4f51514e09d4d34d830d8f957cd6",
+    "https://remorseoblivionnations.com/qwqyzefe?key=2df189462a39ae6f17a4c241b01e6010",
+    "https://remorseoblivionnations.com/qxd5pi2ui?key=4151698fe33b45637e5ecb283e86e145",
+    "https://remorseoblivionnations.com/g469rsru?key=50de282b5b318c4028e111003ca706b6",
+    "https://remorseoblivionnations.com/p0qshcsg?key=d54365def39e9ad6779a5527ea7269e4"
+  ];
+
+  actions.forEach(l=>{
+    console.log(l);
+  });
+}
+</script>
+
+</body>
+</html>
